@@ -42,7 +42,7 @@ Command → Central Orchestrator → resolve opportunity → retrieve approved e
 - `MOCK`: Ask, evaluate and score sequential mock questions
 - `BUILD`: Coordinate prerequisites, materials, quality checks and authorized tracking
 
-Read the [full learning portfolio](PORTFOLIO.md) for consolidated details.
+Read the [full learning portfolio](PORTFOLIO.md) or [download the seven-page PDF](docs/My_Career_Engine_15_Day_Bootcamp_Portfolio.pdf) for consolidated details.
 
 ## Scope
 
